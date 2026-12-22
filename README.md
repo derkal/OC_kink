@@ -1,2 +1,6 @@
 This repository contains the Python notebooks needed to make the figures in our recent paper on the OC stream. 
 The code for the data analysis figures will be uploaded soon.
+
+paper_plot.ipynb contains the code for figures 10-12, and E1.
+
+paper_plot_2.ipynb contains the code for figures 4-9,13,D1,F1
