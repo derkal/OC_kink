@@ -1,4 +1,6 @@
-This repository contains the Python notebooks needed to perform the data analysis, analyze the stream models, and make the figures in our recent paper on the OC stream. 
+This repository contains the Python notebooks needed to perform the data analysis, analyze the stream models, and make the figures in our recent paper on the OC stream.
+
+The data files associated with this paper (both data and stream models) are availbale at https://zenodo.org/records/25525781.
 
 The code for the data analysis and corresponding figures (1-3) is in measurement_code/
 
