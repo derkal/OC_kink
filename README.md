@@ -4,3 +4,5 @@ The code for the data analysis figures will be uploaded soon.
 paper_plot.ipynb contains the code for figures 10-12, and E1.
 
 paper_plot_2.ipynb contains the code for figures 4-9,13,D1,F1
+
+stream_models/ has the code for evolving streams in the combined potential of the Milky Way and LMC.
