@@ -1,5 +1,6 @@
-This repository contains the Python notebooks needed to make the figures in our recent paper on the OC stream. 
-The code for the data analysis figures will be uploaded soon.
+This repository contains the Python notebooks needed to perform the data analysis, aanalyze the stream models, and make the figures in our recent paper on the OC stream. 
+
+The code for the data analysis and corresponding figugres is in measurement_code/
 
 paper_plot.ipynb contains the code for figures 10-12, and E1.
 
